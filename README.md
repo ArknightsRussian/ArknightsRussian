@@ -2,9 +2,9 @@
   <img src="assets/banner.jpg" width="100%" alt="ArknightsRussian — Arknights Russian localization developer" />
 </div>
 
-<p align="center">
-  I develop the Russian localization of Arknights: launcher, story and UI translation, build tools, and the project website.
-</p>
+<h3 align="center">
+  Делаю русскую локализацию Arknights: лаунчер, перевод сюжета и интерфейса, инструменты для сборки и сайт проекта.
+</h3>
 
 ---
 
