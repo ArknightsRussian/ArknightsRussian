@@ -3,7 +3,7 @@
 </div>
 
 <h3 align="center">
-  Делаю русскую локализацию Arknights: лаунчер, перевод сюжета и интерфейса, инструменты для сборки и сайт проекта.
+  I develop the Russian localization of Arknights: launcher, story and UI translation, build tools, and the project website.
 </h3>
 
 ---
